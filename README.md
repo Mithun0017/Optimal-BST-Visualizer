@@ -96,7 +96,7 @@ I'm Mithun, a developer passionate about software development, problem-solving, 
   <a href="https://github.com/Mithun0017">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
-  <a href="https://linkedin.com/in/Mithun0017">
+  <a href="https://linkedin.com/in/mithun0017">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://instagram.com/_mithun0017">
