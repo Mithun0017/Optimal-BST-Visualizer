@@ -114,7 +114,7 @@ I'm Mithun, a developer passionate about software development, problem-solving, 
 </p>
 
 <p align="center">
-  📧 <b>Email:</b> <a href="mailto:mithun0017@gmail.com">mithun0017@gmail.com</a>
+  📧 <b>Email:</b> <a href="mailto:mithun200617@gmail.com">mithun200617@gmail.com</a>
 </p>
 
 ---
